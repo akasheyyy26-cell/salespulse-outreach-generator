@@ -1,0 +1,13 @@
+{
+  "personas": {
+    "Head of Sales": {"pain": "forecasts that miss because deal risk shows up late", "value": "flags at-risk deals early", "question": "How do you spot a deal that is slipping?"},
+    "RevOps Manager": {"pain": "hours spent cleaning CRM data for reports", "value": "builds pipeline reports straight from the CRM", "question": "How long does your weekly pipeline report take?"},
+    "Founder": {"pain": "no clear view of the sales pipeline", "value": "gives a simple weekly view of pipeline health", "question": "How do you check pipeline health today?"}
+  },
+  "objections": {
+    "We already have a CRM": "SalesPulse works on top of it. Which reports do you still build by hand?",
+    "No budget": "Understood. When is your next planning cycle?",
+    "Send me an email": "Sure. Which problem should I focus it on?",
+    "Not interested": "No problem. Is it the timing, or is this already solved?"
+  }
+}
